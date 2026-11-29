@@ -4,6 +4,9 @@ test_cases:
     LOAD_PCT: 20
   response: '7E803410433'
 - expected_values:
+    LOAD_PCT: 21.17647
+  response: '7E803410436'
+- expected_values:
     LOAD_PCT: 21.56863
   response: '7E803410437'
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     LOAD_PCT: 22.7451
   response: 7E80341043A
+- expected_values:
+    LOAD_PCT: 23.92157
+  response: 7E80341043D
